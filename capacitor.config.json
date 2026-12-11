@@ -2,4 +2,5 @@
   "appId": "com.qiyam.nuh",
   "appName": "رحلة القيم",
   "webDir": "www"
+  "bundledWebRuntime": false
 }
